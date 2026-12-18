@@ -1,7 +1,7 @@
 {
   "name": "video-summary",
-  "version": "0.1.2",
-  "description": "Caption-first video acquisition, cross-platform local transcription, timestamped transcripts, and model-generated summaries.",
+  "version": "0.1.3",
+  "description": "Summarize with captions or native audio understanding, with local Whisper for fallback and timestamped transcripts.",
   "author": {
     "name": "Zhi-he-carton"
   },
@@ -18,8 +18,8 @@
   "skills": "./skills/",
   "interface": {
     "displayName": "Video Summary",
-    "shortDescription": "Fetch captions or transcribe videos locally",
-    "longDescription": "Fetch native captions when available, otherwise download audio and transcribe it locally with faster-whisper on macOS or Windows. Produce timestamped subtitles and transcripts for grounded summaries and content lookup.",
+    "shortDescription": "Summarize with captions or native audio",
+    "longDescription": "Summarize with captions or native audio understanding, with local Whisper for fallback and timestamped transcripts.",
     "developerName": "Zhi-he-carton",
     "category": "Productivity",
     "capabilities": [

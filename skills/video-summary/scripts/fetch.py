@@ -175,7 +175,7 @@ def _validate_url(url: str) -> None:
         raise FetchError(
             "invalid_url",
             "fetch accepts one public HTTP(S) URL without embedded credentials; "
-            "send local paths to transcribe instead.",
+            "use local media directly instead.",
             exit_code=EXIT_USAGE,
         )
 
@@ -706,7 +706,7 @@ def acquire(
         "ok": True,
         "status": status,
         "next_action": (
-            "build_transcript_from_subtitle" if subtitle is not None else "transcribe_audio"
+            "build_transcript_from_subtitle" if subtitle is not None else "analyze_audio"
         ),
         "source": source,
         "subtitle": subtitle,

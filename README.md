@@ -1,15 +1,23 @@
 # Video Summary
 
-`video-summary` is a Codex/Claude Skill for caption-first video acquisition and
-local speech-to-text on Windows and macOS. It prefers source captions, falls
-back to audio download plus faster-whisper, and produces timestamped artifacts
-that can be used for grounded summaries and content lookup.
+`video-summary` uses source captions first and prefers native audio understanding
+(Astra when available) for summaries and questions without usable captions.
+Local faster-whisper handles offline speech recognition, timestamped exports
+and fallback on Windows and macOS.
+
+Install globally for Codex and update from GitHub with the skills CLI:
+
+```text
+npx skills add Zhi-he-carton/VideoSummarySKill --skill video-summary -g -a codex -y
+npx skills update video-summary -g
+```
 
 ## Features
 
 - Fetch captions or audio from URLs supported by yt-dlp, including Bilibili.
 - Prefer manual Chinese, automatic Chinese, manual English, and automatic
-  English captions before local transcription.
+  English captions before downloading audio.
+- Use native audio directly or prepare a temporary MP4 for video-only hosts.
 - Transcribe local audio or video with `fast`, `balanced`, or `accurate`
   profiles.
 - Produce WebVTT subtitles and detailed timestamped transcripts.

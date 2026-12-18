@@ -1,7 +1,7 @@
 {
   "name": "video-summary",
   "metadata": {
-    "description": "Install the video-summary Skill for caption-first local video transcription and summarization."
+    "description": "Install the video-summary Skill for captions, native audio understanding and local transcription."
   },
   "owner": {
     "name": "Zhi-he-carton"
@@ -9,7 +9,7 @@
   "plugins": [
     {
       "name": "video-summary",
-      "description": "Fetch captions or transcribe locally on macOS and Windows, then produce timestamped transcripts and summaries.",
+      "description": "Summarize with captions or native audio understanding, with local Whisper for fallback and timestamped transcripts.",
       "author": {
         "name": "Zhi-he-carton"
       },

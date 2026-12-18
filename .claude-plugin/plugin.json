@@ -1,7 +1,7 @@
 {
   "name": "video-summary",
-  "version": "0.1.2",
-  "description": "Caption-first video acquisition, cross-platform local transcription, timestamped transcripts, and model-generated summaries.",
+  "version": "0.1.3",
+  "description": "Summarize with captions or native audio understanding, with local Whisper for fallback and timestamped transcripts.",
   "author": {
     "name": "Zhi-he-carton"
   },

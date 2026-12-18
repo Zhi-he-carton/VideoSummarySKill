@@ -1,7 +1,12 @@
 # video-summary
 
-Codex/Claude Skill for caption-first video acquisition and local faster-whisper
-transcription on Windows and macOS.
+For summaries and questions, use captions first, then native audio understanding
+(Astra when available). The agent handles listening. CLI fetch now returns
+`next_action=analyze_audio` instead of `transcribe_audio` for audio-only results.
+Hosts that need video input can use `video-summary prepare-audio <FILE> --output-dir <TEMP_DIR>`
+to create a temporary black-screen MP4. Direct native listening needs no Whisper setup.
+Use Whisper for offline speech recognition, timestamped exports or fallback.
+The explicit `transcribe` command still runs faster-whisper locally.
 
 ## Runtime setup
 

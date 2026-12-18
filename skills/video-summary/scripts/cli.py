@@ -14,17 +14,19 @@ from collections.abc import Sequence
 _COMMANDS = {
     "doctor": "scripts.doctor",
     "fetch": "scripts.fetch",
+    "prepare-audio": "scripts.prepare_audio",
     "transcribe": "scripts.transcribe",
 }
 
 
 def _usage() -> str:
     return (
-        "Usage: video-summary <doctor|fetch|transcribe> [arguments]\n"
+        "Usage: video-summary <doctor|fetch|prepare-audio|transcribe> [arguments]\n"
         "\n"
         "Commands:\n"
         "  doctor       Check Skill dependencies and runtime capabilities.\n"
-        "  fetch        Prefer captions, otherwise download audio for transcription.\n"
+        "  fetch        Prefer captions, otherwise download audio for native analysis.\n"
+        "  prepare-audio  Wrap audio in a black-screen MP4 for video-only hosts.\n"
         "  transcribe   Transcribe a local audio/video path with faster-whisper.\n"
     )
 

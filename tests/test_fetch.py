@@ -141,7 +141,7 @@ def test_no_caption_downloads_audio_only(tmp_path: Path) -> None:
     )
 
     assert result["status"] == "audio"
-    assert result["next_action"] == "transcribe_audio"
+    assert result["next_action"] == "analyze_audio"
     assert result["subtitle"] is None
     assert (tmp_path / "audio.mp3").read_bytes() == b"fake-mp3"
     audio_options = backend.calls[-1]
